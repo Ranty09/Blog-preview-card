@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: hsl(47, 88%, 63%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+main{
+  width: 350px;
+  padding: 20px ;
+  background-color:hsl(0, 0%, 100%) ;
+  border-radius: 20px;
+  font-family: 'figtree', sans-serif ;
+   box-shadow: 8px 8px 2px black;
+   margin-bottom: 20px;
+}
+.illustration{
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+button{
+  padding: 5px 10px;
+  background-color: hsl(47, 88%, 63%);
+  border: none;
+  font-weight: 800;
+  margin-bottom: 20px;
+  border-radius: 5px ;
+}
+p{
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+h1{
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+.avatar_div{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+
+}
+.avatar_div img{
+  width: 40px;
+}
+.avatar_div p{
+  text-transform: capitalize;
+  font-weight: 800;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+@media screen and (min-width: 768px){
+  main{
+    width: 400px;
+  }
+  button{ 
+    padding: 8px 15px;
+    font-size: 16px;
+  }
+  p{
+  font-size: 18px;
+}
+h1{
+  font-size: 28px;
+}
+h1:hover{
+  color:hsl(47, 88%, 63%) ;
+  cursor: pointer;
+  transition: 1s;
+}
+.avatar_div p{
+  font-size: 16px;
+  
+}
+}
