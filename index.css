@@ -12,6 +12,7 @@ body{
   justify-content: center;
   align-items: center;
   flex-direction: column;
+  height: 100vh;
 }
 main{
   width: 350px;
@@ -83,4 +84,5 @@ h1:hover{
   font-size: 16px;
   
 }
+
 }
